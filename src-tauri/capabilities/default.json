@@ -1,0 +1,15 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Least-privilege capability set for the Matter Lab main window.",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "allow-workspace-load",
+    "allow-workspace-save",
+    "allow-workspace-import-legacy",
+    "allow-workspace-reset",
+    "allow-workspace-restore-latest-legacy-backup",
+    "allow-workspace-diagnostics"
+  ]
+}

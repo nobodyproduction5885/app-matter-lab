@@ -1,0 +1,31 @@
+{
+  "format": "matterlab-hypothetical-project",
+  "schemaVersion": 1,
+  "id": "user-matter-edge-iron-carbon-0001",
+  "name": "Hypothetical iron-carbon acceptance specimen",
+  "kind": "alloy",
+  "evidenceClass": "hypothesis",
+  "datasetVersion": "golden-matter-0.2.0",
+  "createdAt": "2026-10-08T02:24:00.000Z",
+  "updatedAt": "2026-10-08T02:24:00.000Z",
+  "basis": "mass-fraction",
+  "components": [
+    {
+      "entityId": "element-fe",
+      "role": "constituent",
+      "amount": 0.98,
+      "unit": "fraction"
+    },
+    {
+      "entityId": "element-c",
+      "role": "dopant",
+      "amount": 0.02,
+      "unit": "fraction"
+    }
+  ],
+  "phase": "unknown",
+  "morphology": "unknown",
+  "purityPercent": null,
+  "processingSteps": [],
+  "notes": "Synthetic, unverified UI acceptance data only; not an actual material or a measured result."
+}

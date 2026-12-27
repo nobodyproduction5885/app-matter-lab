@@ -1,0 +1,31 @@
+"$schema" = "schemas/schema.json"
+
+[[permission]]
+identifier = "allow-workspace-load"
+description = "Allows the Matter Lab main window to load the local workspace."
+commands.allow = ["workspace_load"]
+
+[[permission]]
+identifier = "allow-workspace-save"
+description = "Allows the Matter Lab main window to save the local workspace transactionally."
+commands.allow = ["workspace_save"]
+
+[[permission]]
+identifier = "allow-workspace-import-legacy"
+description = "Allows the Matter Lab main window to migrate a validated legacy browser workspace into SQLite."
+commands.allow = ["workspace_import_legacy"]
+
+[[permission]]
+identifier = "allow-workspace-reset"
+description = "Allows the Matter Lab main window to reset active workspace records while preserving migration backups."
+commands.allow = ["workspace_reset"]
+
+[[permission]]
+identifier = "allow-workspace-restore-latest-legacy-backup"
+description = "Allows the Matter Lab main window to restore the most recent verified legacy migration backup."
+commands.allow = ["workspace_restore_latest_legacy_backup"]
+
+[[permission]]
+identifier = "allow-workspace-diagnostics"
+description = "Allows the Matter Lab main window to read non-secret workspace storage diagnostics."
+commands.allow = ["workspace_diagnostics"]

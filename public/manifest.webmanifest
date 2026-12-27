@@ -1,0 +1,17 @@
+{
+  "name": "Matter Lab",
+  "short_name": "Matter Lab",
+  "description": "Multiscale matter explorer and virtual experiment workbench",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#07111f",
+  "theme_color": "#07111f",
+  "icons": [
+    {
+      "src": "./assets/matter-lab-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
