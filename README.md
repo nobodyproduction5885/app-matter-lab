@@ -1,25 +1,34 @@
 # Matter Lab
 
-Explore matter at multiple scales through virtual experiments.
+**Fun project · Creative sandbox** · Source under review
 
-## Source overview
+Explore virtual matter experiments and build hypothetical projects for learning.
 
-The workspace includes `src/`, `src-tauri/`, `tests/`.
+[Current scope](docs/STATUS.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md)
 
-See `package.json`, `src-tauri/Cargo.toml` for dependencies and toolchain settings.
+## Try a small example
 
-This source snapshot is under review. Some assets, datasets and local configuration may be absent. The checks below cover selected components. Full runtime behavior remains unverified.
+Start with [`tests/engine.test.mjs`](tests/engine.test.mjs).
 
-## Local data
+Run a virtual experiment twice, changing only one input. Record the units and compare the outputs. Read the [model limits](docs/SCIENTIFIC-INTEGRITY.md) before interpreting a result.
 
-Keep personal workspaces, browser profiles, credentials, backups and exports outside this checkout. Use fictional test inputs. Review changes in a separate copy before sharing. Ignore rules cannot protect tracked files.
+## Scope and data
 
+Hypothetical builder projects are for exploration. Keep their results separate from scientific measurements.
 
-## Source checks
+Use fictional inputs in a separate workspace. Keep credentials, personal data, exports and backups outside the checkout.
 
-- Install dependencies with npm ci --ignore-scripts and run npm run build.
-- Check Rust with cargo check --locked --manifest-path src-tauri/Cargo.toml after preparing any desktop resources. This does not produce an installer.
+## Check the source
+
+Use Node 24.18 or a compatible later 24.x release and npm. See [package scripts](package.json) for the available checks. Start in a clean checkout at the repository root.
+
+```sh
+npm ci --ignore-scripts
+npm run build
+```
+
+These checks cover selected components. See [validation boundaries](docs/STATUS.md) before using the results to assess a release.
 
 ## License
 
-MIT. See the root license file for the applicable terms. Third-party material retains its own terms.
+[MIT](LICENSE) applies to the original project material. Third-party components retain their own terms.
